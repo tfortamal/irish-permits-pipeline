@@ -1,0 +1,23 @@
+name: refresh and test
+on:
+  push:
+  schedule:
+    - cron: "0 6 5 * *"     # 06:00 on the 5th of each month, after DETE updates its files
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Download, parse, model, test and export
+        run: |
+          python -m pipeline.ingest
+          python -m pipeline.run
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exports
+          path: exports/

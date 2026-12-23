@@ -1,0 +1,36 @@
+group_name,pattern
+Amazon,amazon %
+Google,google %
+Microsoft,microsoft %
+Meta,meta platforms%
+Meta,facebook %
+Apple,apple operations%
+Apple,apple distribution%
+Intel,intel ireland%
+Intel,intel research%
+Analog Devices,analog devices%
+Qualcomm,qt technologies%
+Applied Materials,applied materials%
+KLA,kla%tencor%
+Mastercard,mastercard %
+Stripe,stripe %
+TikTok,tiktok %
+Workday,workday %
+Salesforce,salesforce%
+Tata Consultancy Services,tata consultancy%
+Accenture,accenture %
+Infosys,infosys %
+Cognizant,cognizant %
+Wipro,wipro %
+HCL,hcl %
+Capgemini,capgemini %
+Version 1,version 1 %
+Eli Lilly,eli lilly %
+Boston Scientific,boston scientific %
+Medtronic,medtronic %
+Johnson & Johnson,johnson & johnson%
+Johnson & Johnson,johnson and johnson%
+Regeneron,regeneron %
+Pfizer,pfizer %
+Health Service Executive,health service executive%
+Health Service Executive,hse %
