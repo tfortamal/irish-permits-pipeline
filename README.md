@@ -15,7 +15,7 @@ DETE website (9 Excel files, 3 different layouts)
        sql/02_employers.sql  one row per employer + group (Amazon, Google, ...)
        sql/03_marts.sql      gold: top sponsors, growth, monthly trend, first-time sponsors
        sql/tests.sql         8 data-quality tests; nothing is exported if one fails
-  -> exports/*.csv  for Power BI (guide in docs/power-bi-guide.md)
+  -> exports/*.csv  for Tableau (guide in docs/tableau-guide.md)
 ```
 
 Run it:

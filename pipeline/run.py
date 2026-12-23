@@ -3,7 +3,7 @@
   1. parse every raw Excel file into one table (permits_raw)
   2. run the SQL models in sql/ in order (silver, then gold)
   3. run the data-quality tests in sql/tests.sql (stop if any fails)
-  4. export the gold tables to exports/*.csv for Power BI
+  4. export the gold tables to exports/*.csv for Tableau
   5. report gaps between the published month totals and the parsed rows
 
     python -m pipeline.run

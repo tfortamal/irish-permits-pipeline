@@ -1,4 +1,4 @@
--- Gold layer: small tables that answer real questions. Each is exported to CSV for Power BI.
+-- Gold layer: small tables that answer real questions. Each is exported to CSV for Tableau.
 
 -- Permits per employer group per year.
 CREATE OR REPLACE TABLE mart_group_year AS
